@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.photon.camera'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.photon.camera"
+        minSdk 24
+        targetSdk 34
+        versionCode 4
+        versionName "4.0"
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { abortOnError false }
+}
+
+dependencies {
+    // BO'SH — tashqi kutubxona yo'q. Duplicate class imkonsiz.
+}

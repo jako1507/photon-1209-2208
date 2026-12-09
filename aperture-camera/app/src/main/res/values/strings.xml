@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Photon</string>
+    <string name="gallery">Galereya</string>
+    <string name="share">Ulashish</string>
+    <string name="delete">O\'chirish</string>
+    <string name="info">Ma\'lumot</string>
+    <string name="empty_gallery">Hali kadr yo\'q</string>
+</resources>
